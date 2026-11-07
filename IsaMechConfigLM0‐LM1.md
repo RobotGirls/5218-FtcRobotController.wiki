@@ -5,6 +5,7 @@ _Servos:_
 * 0-Turret
 _I2C Bus 0:_
 * 0-IMU
+
 **Expansion Hub**
 _Motors:_
 * 0 - frontRight
