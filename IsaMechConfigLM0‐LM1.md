@@ -1,12 +1,12 @@
 **Control Hub**
-Motors:
+_Motors:_
 * 0-Intake
-Servos:
+_Servos:_
 * 0-Turret
-I2C Bus 0
+_I2C Bus 0:_
 * 0-IMU
 **Expansion Hub**
-Motors:
+_Motors:_
 * 0 - frontRight
 * 1 - backRight 
 * 2 - frontLeft
